@@ -1,0 +1,5 @@
+root_path: /home/robot-zhao/gensong_gmr/TWIST2-master/assets/example_motions/gensong_wheel_rl
+motions:
+- file: pick_up_real_gensong_wheel_rl.pkl
+  weight: 1.0
+  description: gensong_wheel 19-DOF teleop motion

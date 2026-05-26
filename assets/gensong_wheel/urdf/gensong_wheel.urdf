@@ -1,0 +1,2764 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="hybridMobileRobotHand">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="-0.0137379919351689 -1.38398821620354E-05 0.0914979341240593"
+        rpy="0 0 0" />
+      <mass
+        value="184.898733869631" />
+      <inertia
+        ixx="1.38202728170424"
+        ixy="-9.65931157267895E-05"
+        ixz="-0.0252419121213644"
+        iyy="1.81256430495434"
+        iyz="3.25324328856084E-05"
+        izz="2.63249014563406" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.776470588235294 0.756862745098039 0.737254901960784 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="wheel_drive_left_link">
+    <inertial>
+      <origin
+        xyz="8.24192969428594E-09 -0.0478513241137185 -4.87464030757279E-06"
+        rpy="0 0 0" />
+      <mass
+        value="9.59255746550084" />
+      <inertia
+        ixx="0.0320437998866374"
+        ixy="-3.64364808497821E-08"
+        ixz="1.70585754324619E-08"
+        iyy="0.057985458130879"
+        iyz="-2.48307109179278E-07"
+        izz="0.0320432966031676" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/wheel_drive_left_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.776470588235294 0.756862745098039 0.737254901960784 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/wheel_drive_left_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="wheel_drive_left_joint"
+    type="continuous">
+    <origin
+      xyz="-0.225 0.2886 0.1"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="wheel_drive_left_link" />
+    <axis
+      xyz="0 -1 0" />
+  </joint>
+  <link
+    name="wheel_drive_right_link">
+    <inertial>
+      <origin
+        xyz="-9.25107673799275E-09 0.047851323966976 -4.87477976174322E-06"
+        rpy="0 0 0" />
+      <mass
+        value="9.59255749874282" />
+      <inertia
+        ixx="0.0320437999553834"
+        ixy="-3.65491406257208E-08"
+        ixz="-1.6991208493464E-08"
+        iyy="0.0579854583186422"
+        iyz="2.48306397183979E-07"
+        izz="0.0320432967552465" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/wheel_drive_right_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.776470588235294 0.756862745098039 0.737254901960784 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/wheel_drive_right_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="wheel_drive_right_joint"
+    type="continuous">
+    <origin
+      xyz="-0.225 -0.2886 0.1"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="wheel_drive_right_link" />
+    <axis
+      xyz="0 1 0" />
+  </joint>
+  <link
+    name="wheel_driven_left_link">
+    <inertial>
+      <origin
+        xyz="-5.59650306042325E-07 -0.0254999976108827 3.19310203099332E-06"
+        rpy="0 0 0" />
+      <mass
+        value="0.414371451670122" />
+      <inertia
+        ixx="0.000661627636744862"
+        ixy="-5.02429271427016E-09"
+        ixz="1.12854106706407E-08"
+        iyy="0.0011772776005513"
+        iyz="-1.01936113028429E-09"
+        izz="0.000661566359999384" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/wheel_driven_left_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.776470588235294 0.756862745098039 0.737254901960784 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/wheel_driven_left_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="wheel_driven_left_joint"
+    type="continuous">
+    <origin
+      xyz="0.266 0.282 0.075"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="wheel_driven_left_link" />
+    <axis
+      xyz="0 1 0" />
+  </joint>
+  <link
+    name="wheel_driven_right_link">
+    <inertial>
+      <origin
+        xyz="-5.59648388520628E-07 0.0255000023927983 3.19310189927924E-06"
+        rpy="0 0 0" />
+      <mass
+        value="0.414371451663643" />
+      <inertia
+        ixx="0.000661627636745372"
+        ixy="-5.0242795548431E-09"
+        ixz="1.12853744581104E-08"
+        iyy="0.00117727760054074"
+        iyz="-1.01943554870793E-09"
+        izz="0.000661566359984861" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/wheel_driven_right_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.776470588235294 0.756862745098039 0.737254901960784 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/wheel_driven_right_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="wheel_driven_right_joint"
+    type="continuous">
+    <origin
+      xyz="0.266 -0.282 0.075"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="wheel_driven_right_link" />
+    <axis
+      xyz="0 -1 0" />
+  </joint>
+  <link
+    name="leg_low_link">
+    <inertial>
+      <origin
+        xyz="-0.216883493233232 0.00795825336852886 0.0581166264620049"
+        rpy="0 0 0" />
+      <mass
+        value="16.5305117961297" />
+      <inertia
+        ixx="0.0456927805655381"
+        ixy="2.89967041672681E-05"
+        ixz="0.0290957358489561"
+        iyy="0.16998164510068"
+        iyz="-3.66957769966455E-07"
+        izz="0.145870769345791" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/leg_low_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.776470588235294 0.756862745098039 0.737254901960784 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/leg_low_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="leg_low_joint"
+    type="revolute">
+    <origin
+      xyz="0.188 0 0.129"
+      rpy="0 1.309 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="leg_low_link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-1.309"
+      upper="0"
+      effort="169"
+      velocity="4.6" />
+  </joint>
+  <link
+    name="leg_up_link">
+    <inertial>
+      <origin
+        xyz="0.185202350824797 -0.005827014951456 0.0144454009427329"
+        rpy="0 0 0" />
+      <mass
+        value="5.79713516409942" />
+      <inertia
+        ixx="0.00794845599673142"
+        ixy="-1.20502205408508E-05"
+        ixz="-0.011674300484542"
+        iyy="0.0853096175728224"
+        iyz="1.0032773872274E-05"
+        izz="0.0774558183904204" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/leg_up_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.776470588235294 0.756862745098039 0.737254901960784 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/leg_up_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="leg_up_joint"
+    type="revolute">
+    <origin
+      xyz="-0.420177734435745 0 0.112586284619597"
+      rpy="0 -2.793 0" />
+    <parent
+      link="leg_low_link" />
+    <child
+      link="leg_up_link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="0"
+      upper="2.793"
+      effort="169"
+      velocity="0" />
+  </joint>
+  <link
+    name="waist_low_link">
+    <inertial>
+      <origin
+        xyz="0.00355965767558206 0.0140912227494941 0.000333802506439662"
+        rpy="0 0 0" />
+      <mass
+        value="3.37968481795654" />
+      <inertia
+        ixx="0.0124660482998311"
+        ixy="-2.22760449513195E-07"
+        ixz="-2.32084403610267E-05"
+        iyy="0.0140474872539088"
+        iyz="-1.62324847099825E-06"
+        izz="0.0192945862156376" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/waist_low_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.776470588235294 0.756862745098039 0.737254901960784 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/waist_low_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="waist_low_joint"
+    type="revolute">
+    <origin
+      xyz="0.3693 0 0.065118"
+      rpy="0 1.396 0" />
+    <parent
+      link="leg_up_link" />
+    <child
+      link="waist_low_link" />
+    <axis
+      xyz="0 -1 0" />
+    <limit
+      lower="0"
+      upper="1.571"
+      effort="169"
+      velocity="4.6" />
+  </joint>
+  <link
+    name="waist_up_link">
+    <inertial>
+      <origin
+        xyz="-0.0128845754420814 -7.78550208120067E-05 0.0808949997983816"
+        rpy="0 0 0" />
+      <mass
+        value="4.10710736589949" />
+      <inertia
+        ixx="0.00588567806777681"
+        ixy="1.19929564794966E-05"
+        ixz="-0.000965896243184923"
+        iyy="0.00850509688284466"
+        iyz="1.5606296897849E-05"
+        izz="0.00767462554160595" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/waist_up_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.776470588235294 0.756862745098039 0.737254901960784 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/waist_up_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="waist_up_joint"
+    type="revolute">
+    <origin
+      xyz="0 0 0"
+      rpy="0 0 0" />
+    <parent
+      link="waist_low_link" />
+    <child
+      link="waist_up_link" />
+    <axis
+      xyz="-1 0 0" />
+    <limit
+      lower="-0.175"
+      upper="0.175"
+      effort="169"
+      velocity="4.6" />
+  </joint>
+  <link
+    name="chest_link">
+    <inertial>
+      <origin
+        xyz="-0.000107273270755104 6.21728220890888E-05 0.108903909477527"
+        rpy="0 0 0" />
+      <mass
+        value="4.35938194963248" />
+      <inertia
+        ixx="0.0480060620773452"
+        ixy="-4.78243554502677E-06"
+        ixz="-1.42138214133857E-08"
+        iyy="0.0241076409007338"
+        iyz="-2.97833183018696E-07"
+        izz="0.0318721455180768" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/chest_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.776470588235294 0.756862745098039 0.737254901960784 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/chest_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="chest_joint"
+    type="revolute">
+    <origin
+      xyz="0 0 0.2055"
+      rpy="0 0 0" />
+    <parent
+      link="waist_up_link" />
+    <child
+      link="chest_link" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-2.618"
+      upper="2.618"
+      effort="169"
+      velocity="4.6" />
+  </joint>
+  <link
+    name="arm1_left_link">
+    <inertial>
+      <origin
+        xyz="-0.00490407422107991 0.115363855246371 0.00207816170279052"
+        rpy="0 0 0" />
+      <mass
+        value="1.94505012291693" />
+      <inertia
+        ixx="0.0047569404364327"
+        ixy="0.000499311329213715"
+        ixz="-4.24736459581907E-05"
+        iyy="0.00394066761719027"
+        iyz="0.000183448703282239"
+        izz="0.00376475227603249" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/arm1_left_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.776470588235294 0.756862745098039 0.737254901960784 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/arm1_left_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="arm1_left_joint"
+    type="continuous">
+    <origin
+      xyz="0 0.0308000000000004 0.21200246818394"
+      rpy="0 0 0" />
+    <parent
+      link="chest_link" />
+    <child
+      link="arm1_left_link" />
+    <axis
+      xyz="0 -1 0" />
+  </joint>
+  <link
+    name="arm2_left_link">
+    <inertial>
+      <origin
+        xyz="0.0330626747062386 -1.42152115384375E-07 -0.0523208346154868"
+        rpy="0 0 0" />
+      <mass
+        value="2.04685947242303" />
+      <inertia
+        ixx="0.00525727932010582"
+        ixy="1.67663119711669E-09"
+        ixz="0.00039052558099424"
+        iyy="0.00442372884366047"
+        iyz="-6.54165853420356E-09"
+        izz="0.00204071285909417" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/arm2_left_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.776470588235294 0.756862745098039 0.737254901960784 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/arm2_left_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="arm2_left_joint"
+    type="revolute">
+    <origin
+      xyz="-0.035991 0.177 -0.012002"
+      rpy="0 0 0" />
+    <parent
+      link="arm1_left_link" />
+    <child
+      link="arm2_left_link" />
+    <axis
+      xyz="-1 0 0" />
+    <limit
+      lower="-1.571"
+      upper="0"
+      effort="169"
+      velocity="4.6" />
+  </joint>
+  <link
+    name="arm3_left_link">
+    <inertial>
+      <origin
+        xyz="-0.00234521914286392 0.00580698504762875 -0.121580566760409"
+        rpy="0 0 0" />
+      <mass
+        value="1.80515723436359" />
+      <inertia
+        ixx="0.00505886963100093"
+        ixy="4.73455293419427E-06"
+        ixz="1.60653616598068E-05"
+        iyy="0.0055313123994024"
+        iyz="0.000244223524250422"
+        izz="0.00133083498306975" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/arm3_left_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.776470588235294 0.756862745098039 0.737254901960784 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/arm3_left_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="arm3_left_joint"
+    type="continuous">
+    <origin
+      xyz="0.0360000000000012 0 -0.137"
+      rpy="0 0 0" />
+    <parent
+      link="arm2_left_link" />
+    <child
+      link="arm3_left_link" />
+    <axis
+      xyz="0 0 -1" />
+  </joint>
+  <link
+    name="arm4_left_link">
+    <inertial>
+      <origin
+        xyz="0.0516622629486091 -0.0284537673169651 -0.00627631983685439"
+        rpy="0 0 0" />
+      <mass
+        value="1.52563686849697" />
+      <inertia
+        ixx="0.00121192876498771"
+        ixy="0.00042620219256039"
+        ixz="0.000157295165715266"
+        iyy="0.00258936080826254"
+        iyz="-4.50076344125281E-05"
+        izz="0.00232575622624389" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/arm4_left_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.776470588235294 0.756862745098039 0.737254901960784 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/arm4_left_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="arm4_left_joint"
+    type="revolute">
+    <origin
+      xyz="0 0.031 -0.163"
+      rpy="0 0 0" />
+    <parent
+      link="arm3_left_link" />
+    <child
+      link="arm4_left_link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-0.785"
+      upper="1.571"
+      effort="169"
+      velocity="4.6" />
+  </joint>
+  <link
+    name="wrist1_left_link">
+    <inertial>
+      <origin
+        xyz="0.02372 0.020072 -4.0793E-08"
+        rpy="0 0 0" />
+      <mass
+        value="0.12404" />
+      <inertia
+        ixx="9.8402E-05"
+        ixy="-2.8154E-05"
+        ixz="7.3344E-10"
+        iyy="0.00010551"
+        iyz="8.3812E-11"
+        izz="0.00011686" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/wrist1_left_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.1098 0.1098 0.1098 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/wrist1_left_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="wrist1_left_joint"
+    type="revolute">
+    <origin
+      xyz="0.1225 -0.031 -0.01"
+      rpy="0 0 0" />
+    <parent
+      link="arm4_left_link" />
+    <child
+      link="wrist1_left_link" />
+    <axis
+      xyz="-1 0 0" />
+    <limit
+      lower="-1.5708"
+      upper="1.5708"
+      effort="169"
+      velocity="4.6" />
+  </joint>
+  <link
+    name="wrist2_left_link">
+    <inertial>
+      <origin
+        xyz="0.0314998958049496 -0.0371062065681606 0.0027437381627787"
+        rpy="0 0 0" />
+      <mass
+        value="0.91306411417521" />
+      <inertia
+        ixx="0.000425543107040562"
+        ixy="-2.13520450711766E-07"
+        ixz="2.13403048773385E-07"
+        iyy="0.000521182797082897"
+        iyz="2.96619910111212E-08"
+        izz="0.000521182760872121" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/wrist2_left_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/wrist2_left_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="wrist2_left_joint"
+    type="revolute">
+    <origin
+      xyz="0.0524 0.04 0"
+      rpy="0 0 0" />
+    <parent
+      link="wrist1_left_link" />
+    <child
+      link="wrist2_left_link" />
+    <axis
+      xyz="0 -1 0" />
+    <limit
+      lower="-1.5708"
+      upper="1.5708"
+      effort="169"
+      velocity="4.6" />
+  </joint>
+  <link
+    name="wrist3_left_link">
+    <inertial>
+      <origin
+        xyz="0.0231707713259547 -4.87823534049843E-09 -0.0167567625456467"
+        rpy="0 0 0" />
+      <mass
+        value="0.0932218041530766" />
+      <inertia
+        ixx="5.46707755215367E-05"
+        ixy="1.59490171503554E-11"
+        ixz="2.00565602175697E-05"
+        iyy="8.10555697339833E-05"
+        iyz="-3.86700071673485E-11"
+        izz="7.18642278122522E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/wrist3_left_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.866666666666667 0.866666666666667 0.890196078431372 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/wrist3_left_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="wrist3_left_joint"
+    type="revolute">
+    <origin
+      xyz="0.063 -0.03985 0.03985"
+      rpy="0 0 0" />
+    <parent
+      link="wrist2_left_link" />
+    <child
+      link="wrist3_left_link" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="-1.5708"
+      upper="1.5708"
+      effort="169"
+      velocity="4.6" />
+  </joint>
+  <link
+    name="hand_base_link">
+    <inertial>
+      <origin
+        xyz="-0.00157788568070457 -0.00034876725935859 0.0538452219801211"
+        rpy="0 0 0" />
+      <mass
+        value="0.0672935238166485" />
+      <inertia
+        ixx="5.22525212160954E-05"
+        ixy="3.06955729584715E-07"
+        ixz="-3.90341166950521E-07"
+        iyy="3.33522349207724E-05"
+        iyz="-7.76680063574627E-07"
+        izz="2.28469461105385E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/hand_base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/hand_base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="hand_base_joint"
+    type="fixed">
+    <origin
+      xyz="0.046 0 -0.04"
+      rpy="-1.570796 0 -1.570796" />
+    <parent
+      link="wrist3_left_link" />
+    <child
+      link="hand_base_link" />
+    <axis
+      xyz="-1 0 0" />
+  </joint>
+  <link
+    name="thumb_metacarpals_base2">
+    <inertial>
+      <origin
+        xyz="0.00162800681276937 -0.0027668017246415 -0.00184234438641236"
+        rpy="0 0 0" />
+      <mass
+        value="0.00138588296544333" />
+      <inertia
+        ixx="5.26292160685909E-08"
+        ixy="-3.92888681640568E-09"
+        ixz="-2.43767371295222E-09"
+        iyy="4.82620491570326E-08"
+        iyz="3.71869784206147E-09"
+        izz="2.88550286112821E-08" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/thumb_metacarpals_base2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/thumb_metacarpals_base2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="thumb_cmc_yaw"
+    type="revolute">
+    <origin
+      xyz="0.011508 -0.022975 0.032794"
+      rpy="0 0 0" />
+    <parent
+      link="hand_base_link" />
+    <child
+      link="thumb_metacarpals_base2" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="0"
+      upper="1.36"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="thumb_metacarpals">
+    <inertial>
+      <origin
+        xyz="4.24816204999817E-05 1.74183907812875E-05 0.0228341640631254"
+        rpy="0 0 0" />
+      <mass
+        value="0.0123381586619931" />
+      <inertia
+        ixx="1.10292537368909E-06"
+        ixy="-5.99642232777877E-10"
+        ixz="-1.14233573940545E-07"
+        iyy="1.76757772551884E-06"
+        iyz="-4.03963570823777E-10"
+        izz="9.36347792411098E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/thumb_metacarpals.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/thumb_metacarpals.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="thumb_cmc_pitch"
+    type="revolute">
+    <origin
+      xyz="0.0061649 -0.010678 -0.004891"
+      rpy="0 -1.1529 2.0944" />
+    <parent
+      link="thumb_metacarpals_base2" />
+    <child
+      link="thumb_metacarpals" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="0"
+      upper="0.58"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="thumb_distal">
+    <inertial>
+      <origin
+        xyz="-0.00413725702921841 -5.90704520436747E-08 0.023011401589736"
+        rpy="0 0 0" />
+      <mass
+        value="0.00763332957284057" />
+      <inertia
+        ixx="1.3057487813702E-06"
+        ixy="-1.19781508112714E-11"
+        ixz="-7.19551697268541E-08"
+        iyy="1.2248908905341E-06"
+        iyz="4.55347974652679E-12"
+        izz="2.77271910592615E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/thumb_distal.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/thumb_distal.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="thumb_ip"
+    type="revolute">
+    <origin
+      xyz="0.0037776 0 0.045368"
+      rpy="0 0 0" />
+    <parent
+      link="thumb_metacarpals" />
+    <child
+      link="thumb_distal" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="0"
+      upper="1.08"
+      effort="100"
+      velocity="1" />
+    <mimic
+      joint="thumb_cmc_pitch"
+      multiplier="1.86"
+      offset="0" />
+  </joint>
+  <link
+    name="index_proximal">
+    <inertial>
+      <origin
+        xyz="-0.00208656556336452 2.53838713251686E-06 0.0172734941980264"
+        rpy="0 0 0" />
+      <mass
+        value="0.00253174651934627" />
+      <inertia
+        ixx="2.65988714157799E-07"
+        ixy="-1.67174578825824E-11"
+        ixz="-4.31047725546034E-08"
+        iyy="2.72914069166233E-07"
+        iyz="1.8756709532167E-10"
+        izz="8.56017305636748E-08" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/index_proximal.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/index_proximal.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="index_mcp_pitch"
+    type="revolute">
+    <origin
+      xyz="0.0024758 -0.02419 0.098779"
+      rpy="0.05236 0 0" />
+    <parent
+      link="hand_base_link" />
+    <child
+      link="index_proximal" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="0"
+      upper="1.60"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="index_distal">
+    <inertial>
+      <origin
+        xyz="0.00658986616416549 5.13855642059191E-06 0.0194393600039178"
+        rpy="0 0 0" />
+      <mass
+        value="0.00376951085886838" />
+      <inertia
+        ixx="3.22347106085043E-07"
+        ixy="1.3801788663582E-11"
+        ixz="1.14352857317951E-07"
+        iyy="3.65328133721509E-07"
+        iyz="-2.11505011705634E-10"
+        izz="1.24287996386442E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/index_distal.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/index_distal.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="index_dip"
+    type="revolute">
+    <origin
+      xyz="-0.0052516 0 0.036625"
+      rpy="0 0 0" />
+    <parent
+      link="index_proximal" />
+    <child
+      link="index_distal" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="0"
+      upper="1.43"
+      effort="100"
+      velocity="1" />
+    <mimic
+      joint="index_mcp_pitch"
+      multiplier="0.89"
+      offset="0" />
+  </joint>
+  <link
+    name="middle_proximal">
+    <inertial>
+      <origin
+        xyz="-0.00208660654138235 2.56918180119303E-06 0.0172735011723351"
+        rpy="0 0 0" />
+      <mass
+        value="0.00253177375206983" />
+      <inertia
+        ixx="2.65989021304483E-07"
+        ixy="-1.69816046635662E-11"
+        ixz="-4.31046683215273E-08"
+        iyy="2.72914402745606E-07"
+        iyz="1.87484652324395E-10"
+        izz="8.5602213431865E-08" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/middle_proximal.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/middle_proximal.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="middle_mcp_pitch"
+    type="revolute">
+    <origin
+      xyz="0.00052576 -0.00634 0.1027"
+      rpy="0 0 0" />
+    <parent
+      link="hand_base_link" />
+    <child
+      link="middle_proximal" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="0"
+      upper="1.60"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="middle_distal">
+    <inertial>
+      <origin
+        xyz="0.00658986516319194 5.10862924271716E-06 0.0194393315699782"
+        rpy="0 0 0" />
+      <mass
+        value="0.00376952789210256" />
+      <inertia
+        ixx="3.22348591068053E-07"
+        ixy="1.37122394856588E-11"
+        ixz="1.1435291391668E-07"
+        iyy="3.65329535087755E-07"
+        iyz="-2.10453810291991E-10"
+        izz="1.24288425862546E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/middle_distal.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/middle_distal.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="middle_dip"
+    type="revolute">
+    <origin
+      xyz="-0.0052516 0 0.036625"
+      rpy="0 0 0" />
+    <parent
+      link="middle_proximal" />
+    <child
+      link="middle_distal" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="0"
+      upper="1.43"
+      effort="100"
+      velocity="1" />
+    <mimic
+      joint="middle_mcp_pitch"
+      multiplier="0.89"
+      offset="0" />
+  </joint>
+  <link
+    name="ring_proximal">
+    <inertial>
+      <origin
+        xyz="-0.00208667931345812 2.63000419462034E-06 0.0172734926448377"
+        rpy="0 0 0" />
+      <mass
+        value="0.00253182223645066" />
+      <inertia
+        ixx="2.65989756076584E-07"
+        ixy="-1.74912952703656E-11"
+        ixz="-4.31043325594253E-08"
+        iyy="2.7291510093393E-07"
+        iyz="1.87158326740895E-10"
+        izz="8.56031522765909E-08" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/ring_proximal.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/ring_proximal.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="ring_mcp_pitch"
+    type="revolute">
+    <origin
+      xyz="0.0010258 0.011135 0.098767"
+      rpy="-0.05236 0 0" />
+    <parent
+      link="hand_base_link" />
+    <child
+      link="ring_proximal" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="0"
+      upper="1.60"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="ring_distal">
+    <inertial>
+      <origin
+        xyz="0.00658986648895491 5.05883528165163E-06 0.019439397215532"
+        rpy="0 0 0" />
+      <mass
+        value="0.00376949588316609" />
+      <inertia
+        ixx="3.2234524157181E-07"
+        ixy="1.35766976056011E-11"
+        ixz="1.14353011012842E-07"
+        iyy="3.65326570102147E-07"
+        iyz="-2.08672149138738E-10"
+        izz="1.24287770218135E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/ring_distal.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/ring_distal.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="ring_dip"
+    type="revolute">
+    <origin
+      xyz="-0.0052516 0 0.036625"
+      rpy="0 0 0" />
+    <parent
+      link="ring_proximal" />
+    <child
+      link="ring_distal" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="0"
+      upper="1.43"
+      effort="100"
+      velocity="1" />
+    <mimic
+      joint="ring_mcp_pitch"
+      multiplier="0.89"
+      offset="0" />
+  </joint>
+  <link
+    name="pinky_proximal">
+    <inertial>
+      <origin
+        xyz="-0.00208673599799501 2.68062251165824E-06 0.0172734848131236"
+        rpy="0 0 0" />
+      <mass
+        value="0.00253185993162408" />
+      <inertia
+        ixx="2.6599033687183E-07"
+        ixy="-1.79030790016555E-11"
+        ixz="-4.31040829565781E-08"
+        iyy="2.72915617381577E-07"
+        iyz="1.86906787420486E-10"
+        izz="8.56039175034871E-08" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/pinky_proximal.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/pinky_proximal.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="pinky_mcp_pitch"
+    type="revolute">
+    <origin
+      xyz="0.0024758 0.028372 0.092741"
+      rpy="-0.087266 0 0" />
+    <parent
+      link="hand_base_link" />
+    <child
+      link="pinky_proximal" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="0"
+      upper="1.60"
+      effort="100"
+      velocity="1" />
+    
+  </joint>
+  <link
+    name="pinky_distal">
+    <inertial>
+      <origin
+        xyz="0.00658987588903027 5.03087534178825E-06 0.0194394491065091"
+        rpy="0 0 0" />
+      <mass
+        value="0.00376948071276134" />
+      <inertia
+        ixx="3.22343583730488E-07"
+        ixy="1.35768173270357E-11"
+        ixz="1.14353289593012E-07"
+        iyy="3.65325180884183E-07"
+        iyz="-2.0744198062439E-10"
+        izz="1.24287567374229E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/pinky_distal.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/pinky_distal.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="pinky_dip"
+    type="revolute">
+    <origin
+      xyz="-0.0052516 0 0.036625"
+      rpy="0 0 0" />
+    <parent
+      link="pinky_proximal" />
+    <child
+      link="pinky_distal" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="0"
+      upper="1.43"
+      effort="100"
+      velocity="1" />
+    <mimic
+      joint="pinky_mcp_pitch"
+      multiplier="0.89"
+      offset="0" />
+  </joint>
+  <link
+    name="arm1_right_link">
+    <inertial>
+      <origin
+        xyz="-0.00486923698543187 -0.115365936017416 0.00207423143640106"
+        rpy="0 0 0" />
+      <mass
+        value="1.94496980980196" />
+      <inertia
+        ixx="0.00475884638185044"
+        ixy="-0.000499011477268185"
+        ixz="-4.1966508534358E-05"
+        iyy="0.00394239225284518"
+        iyz="-0.000183268077043767"
+        izz="0.00376476200136458" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/arm1_right_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.776470588235294 0.756862745098039 0.737254901960784 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/arm1_right_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="arm1_right_joint"
+    type="continuous">
+    <origin
+      xyz="0 -0.0308000000000007 0.212001277097576"
+      rpy="0 0 0" />
+    <parent
+      link="chest_link" />
+    <child
+      link="arm1_right_link" />
+    <axis
+      xyz="0 1 0" />
+  </joint>
+  <link
+    name="arm2_right_link">
+    <inertial>
+      <origin
+        xyz="0.0330626935563877 -1.40240848878204E-07 -0.0523208318938457"
+        rpy="0 0 0" />
+      <mass
+        value="2.04686135379042" />
+      <inertia
+        ixx="0.00525728067102607"
+        ixy="1.66166799182418E-09"
+        ixz="0.000390525579356809"
+        iyy="0.00442372976410475"
+        iyz="-7.07067992881997E-09"
+        izz="0.00204071324711442" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/arm2_right_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.776470588235294 0.756862745098039 0.737254901960784 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/arm2_right_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="arm2_right_joint"
+    type="revolute">
+    <origin
+      xyz="-0.0359909326494542 -0.177000000000001 -0.0120012770975786"
+      rpy="0 0 0" />
+    <parent
+      link="arm1_right_link" />
+    <child
+      link="arm2_right_link" />
+    <axis
+      xyz="-1 0 0" />
+    <limit
+      lower="0"
+      upper="1.571"
+      effort="169"
+      velocity="4.6" />
+  </joint>
+  <link
+    name="arm3_right_link">
+    <inertial>
+      <origin
+        xyz="-0.00234555384743979 -0.00580793089268028 -0.121581440389869"
+        rpy="0 0 0" />
+      <mass
+        value="1.80516892357802" />
+      <inertia
+        ixx="0.00505877401249057"
+        ixy="-4.78317862840033E-06"
+        ixz="1.6067405140961E-05"
+        iyy="0.00553122586781714"
+        iyz="-0.000244232805998327"
+        izz="0.00133081957945056" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/arm3_right_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.776470588235294 0.756862745098039 0.737254901960784 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/arm3_right_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="arm3_right_joint"
+    type="continuous">
+    <origin
+      xyz="0.0360000000000012 0 -0.137"
+      rpy="0 0 0" />
+    <parent
+      link="arm2_right_link" />
+    <child
+      link="arm3_right_link" />
+    <axis
+      xyz="0 0 -1" />
+  </joint>
+  <link
+    name="arm4_right_link">
+    <inertial>
+      <origin
+        xyz="0.0516623148499344 0.0284540672891278 -0.00627586818372766"
+        rpy="0 0 0" />
+      <mass
+        value="1.52564211716055" />
+      <inertia
+        ixx="0.00121193678477449"
+        ixy="-0.000426208742691856"
+        ixz="0.000157292746704585"
+        iyy="0.00258937074343349"
+        iyz="4.50025877686291E-05"
+        izz="0.00232576574568371" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/arm4_right_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.776470588235294 0.756862745098039 0.737254901960784 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/arm4_right_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="arm4_right_joint"
+    type="revolute">
+    <origin
+      xyz="0 -0.0309999999999978 -0.163"
+      rpy="0 0 0" />
+    <parent
+      link="arm3_right_link" />
+    <child
+      link="arm4_right_link" />
+    <axis
+      xyz="0 -1 0" />
+    <limit
+      lower="-1.571"
+      upper="0.785"
+      effort="169"
+      velocity="4.6" />
+  </joint>
+  <link
+    name="wrist1_right_link">
+    <inertial>
+      <origin
+        xyz="0.0237204356495507 -0.0200721362196205 4.07932388327052E-08"
+        rpy="0 0 0" />
+      <mass
+        value="0.124036237645732" />
+      <inertia
+        ixx="9.84023806780703E-05"
+        ixy="2.81538377366165E-05"
+        ixz="-7.33439828421189E-10"
+        iyy="0.000105509806997285"
+        iyz="8.38115843405139E-11"
+        izz="0.000116864152089136" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/wrist1_right_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.109803921568627 0.109803921568627 0.109803921568627 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/wrist1_right_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="wrist1_right_joint"
+    type="revolute">
+    <origin
+      xyz="0.1225 0.031 -0.01"
+      rpy="0 0 0" />
+    <parent
+      link="arm4_right_link" />
+    <child
+      link="wrist1_right_link" />
+    <axis
+      xyz="-1 0 0" />
+    <limit
+      lower="-1.5708"
+      upper="1.5708"
+      effort="169"
+      velocity="4.6" />
+  </joint>
+  <link
+    name="wrist2_right_link">
+    <inertial>
+      <origin
+        xyz="0.0314996855096015 0.0371062067122862 0.00274366936299162"
+        rpy="0 0 0" />
+      <mass
+        value="0.913064194999298" />
+      <inertia
+        ixx="0.00042554309620179"
+        ixy="2.13533535280941E-07"
+        ixz="2.13448694083151E-07"
+        iyy="0.000521182976573797"
+        iyz="-2.96581151264849E-08"
+        izz="0.000521182884503969" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/wrist2_right_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/wrist2_right_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="wrist2_right_joint"
+    type="revolute">
+    <origin
+      xyz="0.0524 -0.04 0"
+      rpy="0 0 0" />
+    <parent
+      link="wrist1_right_link" />
+    <child
+      link="wrist2_right_link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-1.5708"
+      upper="1.5708"
+      effort="169"
+      velocity="4.6" />
+  </joint>
+  <link
+    name="wrist3_right_link">
+    <inertial>
+      <origin
+        xyz="0.0231707713259546 -4.87823539508801E-09 -0.0167567625456467"
+        rpy="0 0 0" />
+      <mass
+        value="0.0932218041530766" />
+      <inertia
+        ixx="5.46707755215366E-05"
+        ixy="1.59490172127868E-11"
+        ixz="2.00565602175697E-05"
+        iyy="8.10555697339833E-05"
+        iyz="-3.86700071952353E-11"
+        izz="7.18642278122523E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/wrist3_right_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.866666666666667 0.866666666666667 0.890196078431372 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/wrist3_right_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="wrist3_right_joint"
+    type="revolute">
+    <origin
+      xyz="0.062999 0.03985 0.03985"
+      rpy="0 0 0" />
+    <parent
+      link="wrist2_right_link" />
+    <child
+      link="wrist3_right_link" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="-1.5708"
+      upper="1.5708"
+      effort="169"
+      velocity="4.6" />
+  </joint>
+  <link
+    name="hand_base_right_link">
+    <inertial>
+      <origin
+        xyz="-0.00160320773490556 0.000358462699237561 0.0538002704027215"
+        rpy="0 0 0" />
+      <mass
+        value="0.06740077960995" />
+      <inertia
+        ixx="5.22359941041901E-05"
+        ixy="3.0391535852764E-07"
+        ixz="3.88322215371643E-07"
+        iyy="3.33473043513648E-05"
+        iyz="-7.77555280794861E-07"
+        izz="2.28342677422006E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/hand_base_right_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 0.6 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/hand_base_right_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="hand_base_joint_right"
+    type="fixed">
+    <origin
+      xyz="0.046 0 -0.04"
+      rpy="1.570796 0 1.570796" />
+    <parent
+      link="wrist3_right_link" />
+    <child
+      link="hand_base_right_link" />
+    <axis
+      xyz="-1 0 0" />
+  </joint>
+  <link
+    name="thumb_metacarpals_right_base2">
+    <inertial>
+      <origin
+        xyz="0.00162795738393507 0.00276671978336815 -0.00184227725602707"
+        rpy="0 0 0" />
+      <mass
+        value="0.00138591070212997" />
+      <inertia
+        ixx="5.26294625624223E-08"
+        ixy="-3.9288013799604E-09"
+        ixz="2.43766268199571E-09"
+        iyy="4.82623724532942E-08"
+        iyz="3.71867754115443E-09"
+        izz="2.88555522060562E-08" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/thumb_metacarpals_right_base2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.164705882352941 0.282352941176471 0.443137254901961 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/thumb_metacarpals_right_base2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="thumb_cmc_yaw_right"
+    type="revolute">
+    <origin
+      xyz="0.011508 0.022975 0.032794"
+      rpy="0 0 0" />
+    <parent
+      link="hand_base_right_link" />
+    <child
+      link="thumb_metacarpals_right_base2" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="0"
+      upper="1.36"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="thumb_metacarpals_right">
+    <inertial>
+      <origin
+        xyz="4.24920612856275E-05 -1.67885666835232E-05 0.0228341522590467"
+        rpy="0 0 0" />
+      <mass
+        value="0.0123381607727595" />
+      <inertia
+        ixx="1.10292488693766E-06"
+        ixy="-6.14241939151719E-10"
+        ixz="1.14233108676795E-07"
+        iyy="1.76757658485787E-06"
+        iyz="-4.24576599367025E-10"
+        izz="9.36348143657406E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/thumb_metacarpals_right.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 0.6 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/thumb_metacarpals_right.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="thumb_cmc_pitch_right"
+    type="revolute">
+    <origin
+      xyz="0.0061649 0.010678 -0.004891"
+      rpy="0 -1.1529 -2.0944" />
+    <parent
+      link="thumb_metacarpals_right_base2" />
+    <child
+      link="thumb_metacarpals_right" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="0"
+      upper="0.58"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="thumb_distal_right">
+    <inertial>
+      <origin
+        xyz="-0.00413690727496815 -4.54842793429222E-07 0.0230097179163771"
+        rpy="0 0 0" />
+      <mass
+        value="0.00763302603723749" />
+      <inertia
+        ixx="1.30546842791578E-06"
+        ixy="-2.61617511029467E-12"
+        ixz="7.19030685242407E-08"
+        iyy="1.22457212713176E-06"
+        iyz="1.66931068485225E-11"
+        izz="2.7729897944409E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/thumb_distal_right.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.792156862745098 0.792156862745098 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/thumb_distal_right.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="thumb_ip_right"
+    type="revolute">
+    <origin
+      xyz="0.0037776 0 0.045368"
+      rpy="0 0 0" />
+    <parent
+      link="thumb_metacarpals_right" />
+    <child
+      link="thumb_distal_right" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="0"
+      upper="1.08"
+      effort="100"
+      velocity="1" />
+    <mimic
+      joint="thumb_cmc_pitch_right"
+      multiplier="1.86"
+      offset="0" />
+  </joint>
+  <link
+    name="index_proximal_right">
+    <inertial>
+      <origin
+        xyz="-0.00208665596033792 -4.8964990644329E-06 0.0172736718900068"
+        rpy="0 0 0" />
+      <mass
+        value="0.00253178529301663" />
+      <inertia
+        ixx="2.65990159539482E-07"
+        ixy="-3.55165625722842E-11"
+        ixz="4.31046335852167E-08"
+        iyy="2.72915460277804E-07"
+        iyz="1.75935978708959E-10"
+        izz="8.56026306687528E-08" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/index_proximal_right.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.980392156862745 0.780392156862745 0.627450980392157 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/index_proximal_right.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="index_mcp_pitch_right"
+    type="revolute">
+    <origin
+      xyz="0.0024758 0.02419 0.098779"
+      rpy="-0.05236 0 0" />
+    <parent
+      link="hand_base_right_link" />
+    <child
+      link="index_proximal_right" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="0"
+      upper="1.60"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="index_distal_right">
+    <inertial>
+      <origin
+        xyz="0.00658940011630532 -4.59976557022623E-06 0.0194434136420913"
+        rpy="0 0 0" />
+      <mass
+        value="0.00376787129082313" />
+      <inertia
+        ixx="3.22116619426455E-07"
+        ixy="1.03152735699049E-11"
+        ixz="-1.14363506430985E-07"
+        iyy="3.65131844686317E-07"
+        iyz="-1.97263639269362E-10"
+        izz="1.24256890612907E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/index_distal_right.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.164705882352941 0.282352941176471 0.443137254901961 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/index_distal_right.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="index_dip_right"
+    type="revolute">
+    <origin
+      xyz="-0.0052516 0 0.036625"
+      rpy="0 0 0" />
+    <parent
+      link="index_proximal_right" />
+    <child
+      link="index_distal_right" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="0"
+      upper="1.43"
+      effort="100"
+      velocity="1" />
+    <mimic
+      joint="index_mcp_pitch_right"
+      multiplier="0.89"
+      offset="0" />
+  </joint>
+  <link
+    name="middle_proximal_right">
+    <inertial>
+      <origin
+        xyz="-0.00208661081773556 -4.93451838476378E-06 0.0172736805321904"
+        rpy="0 0 0" />
+      <mass
+        value="0.00253175497594429" />
+      <inertia
+        ixx="2.65989683690695E-07"
+        ixy="-3.58343951791586E-11"
+        ixz="4.31048601085216E-08"
+        iyy="2.72915006047006E-07"
+        iyz="1.75718024412593E-10"
+        izz="8.56020467202518E-08" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/middle_proximal_right.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.164705882352941 0.282352941176471 0.443137254901961 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/middle_proximal_right.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="middle_mcp_pitch_right"
+    type="revolute">
+    <origin
+      xyz="0.00052576 0.00634 0.1027"
+      rpy="0 0 0" />
+    <parent
+      link="hand_base_right_link" />
+    <child
+      link="middle_proximal_right" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="0"
+      upper="1.60"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="middle_distal_right">
+    <inertial>
+      <origin
+        xyz="0.00658940304809306 -4.5885743593238E-06 0.0194434523296449"
+        rpy="0 0 0" />
+      <mass
+        value="0.00376786259758948" />
+      <inertia
+        ixx="3.221153658306E-07"
+        ixy="1.02639617308432E-11"
+        ixz="-1.14363547272711E-07"
+        iyy="3.65130723083104E-07"
+        iyz="-1.96904618797577E-10"
+        izz="1.24256787913797E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/middle_distal_right.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.164705882352941 0.282352941176471 0.443137254901961 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/middle_distal_right.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="middle_dip_right"
+    type="revolute">
+    <origin
+      xyz="-0.0052516 0 0.036625"
+      rpy="0 0 0" />
+    <parent
+      link="middle_proximal_right" />
+    <child
+      link="middle_distal_right" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="0"
+      upper="1.43"
+      effort="100"
+      velocity="1" />
+    <mimic
+      joint="middle_mcp_pitch_right"
+      multiplier="0.89"
+      offset="0" />
+  </joint>
+  <link
+    name="ring_proximal_right">
+    <inertial>
+      <origin
+        xyz="-0.00208654311325356 -4.98538564003281E-06 0.0172736743497407"
+        rpy="0 0 0" />
+      <mass
+        value="0.00253170963529411" />
+      <inertia
+        ixx="2.6598913795678E-07"
+        ixy="-3.62757108675266E-11"
+        ixz="4.31050611555507E-08"
+        iyy="2.72914417061517E-07"
+        iyz="1.75554984053478E-10"
+        izz="8.56012458677515E-08" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/ring_proximal_right.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.980392156862745 0.780392156862745 0.627450980392157 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/ring_proximal_right.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="ring_mcp_pitch_right"
+    type="revolute">
+    <origin
+      xyz="0.0010258 -0.011135 0.098767"
+      rpy="0.05236 0 0" />
+    <parent
+      link="hand_base_right_link" />
+    <child
+      link="ring_proximal_right" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="0"
+      upper="1.60"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="ring_distal_right">
+    <inertial>
+      <origin
+        xyz="0.00658940273069729 -4.56628863591824E-06 0.0194435005686854"
+        rpy="0 0 0" />
+      <mass
+        value="0.0037678395356105" />
+      <inertia
+        ixx="3.22112632437858E-07"
+        ixy="1.01848408913558E-11"
+        ixz="-1.1436348915342E-07"
+        iyy="3.65128262095686E-07"
+        iyz="-1.96145632992445E-10"
+        izz="1.24256284608064E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/ring_distal_right.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.164705882352941 0.282352941176471 0.443137254901961 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/ring_distal_right.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="ring_dip_right"
+    type="revolute">
+    <origin
+      xyz="-0.0052516 0 0.036625"
+      rpy="0 0 0" />
+    <parent
+      link="ring_proximal_right" />
+    <child
+      link="ring_distal_right" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="0"
+      upper="1.43"
+      effort="100"
+      velocity="1" />
+    <mimic
+      joint="ring_mcp_pitch_right"
+      multiplier="0.89"
+      offset="0" />
+  </joint>
+  <link
+    name="pinky_proximal_right">
+    <inertial>
+      <origin
+        xyz="-0.00208649034130813 -5.02314582560837E-06 0.0172736680793697"
+        rpy="0 0 0" />
+      <mass
+        value="0.00253167400540778" />
+      <inertia
+        ixx="2.65988718820404E-07"
+        ixy="-3.66012295280295E-11"
+        ixz="4.31052220484445E-08"
+        iyy="2.72913936904813E-07"
+        iyz="1.75447396222308E-10"
+        izz="8.56006424720129E-08" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/pinky_proximal_right.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.980392156862745 0.780392156862745 0.627450980392157 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/pinky_proximal_right.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="pinky_mcp_pitch_right"
+    type="revolute">
+    <origin
+      xyz="0.0024758 -0.028372 0.092741"
+      rpy="0.087266 0 0" />
+    <parent
+      link="hand_base_right_link" />
+    <child
+      link="pinky_proximal_right" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="0"
+      upper="1.60"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="pinky_distal_right">
+    <inertial>
+      <origin
+        xyz="0.00658940431519205 -4.55268314210333E-06 0.0194435341098305"
+        rpy="0 0 0" />
+      <mass
+        value="0.00376782669873412" />
+      <inertia
+        ixx="3.22111112339498E-07"
+        ixy="1.01707985908333E-11"
+        ixz="-1.14363524419061E-07"
+        iyy="3.65126916899176E-07"
+        iyz="-1.95589215866356E-10"
+        izz="1.24256004854426E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/pinky_distal_right.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.164705882352941 0.282352941176471 0.443137254901961 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot/meshes_wheel/pinky_distal_right.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="pinky_dip_right"
+    type="revolute">
+    <origin
+      xyz="-0.0052516 0 0.036625"
+      rpy="0 0 0" />
+    <parent
+      link="pinky_proximal_right" />
+    <child
+      link="pinky_distal_right" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="0"
+      upper="1.43"
+      effort="100"
+      velocity="1" />
+    <mimic
+      joint="pinky_mcp_pitch_right"
+      multiplier="0.89"
+      offset="0" />
+  </joint>
+</robot>

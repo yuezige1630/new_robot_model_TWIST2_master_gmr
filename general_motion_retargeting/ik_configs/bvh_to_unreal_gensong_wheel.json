@@ -1,0 +1,229 @@
+{
+    "robot_root_name": "base_link",
+    "human_root_name": "Hips",
+    "ground_height": 0.0,
+    "human_height_assumption": 1.8,
+    "use_ik_match_table1": true,
+    "use_ik_match_table2": false,
+    "human_scale_table": {
+        "Hips": 1.1,
+        "Spine3": 1.1,
+        "Spine": 1.1,
+        "LeftUpperLeg": 0.5,
+        "LeftLowerLeg": 1.0,
+        "LeftToe": 1.1,
+        "LeftShoulder": 1.1,
+        "RightShoulder": 1.1,
+        "LeftUpperArm": 1.1,
+        "RightUpperArm": 1.1,
+        "LeftLowerArm": 1.1,
+        "RightLowerArm": 1.1,
+        "LeftHand": 1.0,
+        "RightHand": 1.0,
+        "RightThumbFinger": 1.1,
+        "RightThumbFinger1": 1.1,
+        "RightThumbFinger2": 1.1,
+        "RightIndexFinger": 1.1,
+        "RightIndexFinger1": 1.1,
+        "RightIndexFinger2": 1.1,
+        "RightIndexFinger3": 1.1,
+        "RightMiddleFinger": 1.1,
+        "RightMiddleFinger1": 1.1,
+        "RightMiddleFinger2": 1.1,
+        "RightMiddleFinger3": 1.1,
+        "RightRingFinger": 1.1,
+        "RightRingFinger1": 1.1,
+        "RightRingFinger2": 1.1,
+        "RightRingFinger3": 1.1,
+        "RightPinkyFinger": 1.1,
+        "RightPinkyFinger1": 1.1,
+        "RightPinkyFinger2": 1.1,
+        "RightPinkyFinger3": 1.1,
+        "LeftThumbFinger": 1.1,
+        "LeftThumbFinger1": 1.1,
+        "LeftThumbFinger2": 1.1,
+        "LeftIndexFinger": 1.1,
+        "LeftIndexFinger1": 1.1,
+        "LeftIndexFinger2": 1.1,
+        "LeftIndexFinger3": 1.1,
+        "LeftMiddleFinger": 1.1,
+        "LeftMiddleFinger1": 1.1,
+        "LeftMiddleFinger2": 1.1,
+        "LeftMiddleFinger3": 1.1,
+        "LeftRingFinger": 1.1,
+        "LeftRingFinger1": 1.1,
+        "LeftRingFinger2": 1.1,
+        "LeftRingFinger3": 1.1,
+        "LeftPinkyFinger": 1.1,
+        "LeftPinkyFinger1": 1.1,
+        "LeftPinkyFinger2": 1.1,
+        "LeftPinkyFinger3": 1.1
+    },
+    "ik_match_table1": {
+        "base_link": [
+            "LeftToe",
+            100,
+            10,
+            [
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.5, -0.5, 0.5, -0.5
+            ]
+        ],
+        "chest_link": [
+            "Spine3",
+            0,
+            10,
+            [
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+               0.5, -0.5, 0.5, -0.5
+            ]
+        ],
+        "waist_up_link": [
+            "Hips",
+            0,
+            10,
+            [
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+               0.5, -0.5, 0.5, -0.5
+            ]
+        ],
+        "waist_low_link": [
+            "Spine",
+            0,
+            10,
+            [
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+               0.5, -0.5, 0.5, -0.5
+            ]
+        ],
+        "leg_up_link": [
+            "LeftLowerLeg",
+            10,
+            10,
+            [
+                0.0,
+                0.0,
+                0.0
+            ],
+          [
+                0,
+                0.707,
+                -0.707,
+                0
+          ]
+        ],
+        "arm2_left_link": [
+            "LeftUpperArm",
+            0,
+            10,
+            [
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.7071,
+                0,
+                -0.7071,
+                0
+            ]
+        ],
+        "arm4_left_link": [
+            "LeftLowerArm",
+            0,
+            10,
+            [
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                1,
+                0,
+                0,
+                0
+            ]
+        ],
+        "wrist1_left_link": [
+            "LeftHand",
+            0,
+            10,
+            [
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                1,
+                0,
+                0,
+                0
+            ]
+        ],
+        "arm2_right_link": [
+            "RightUpperArm",
+            0,
+            10,
+            [
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.7071,
+                0.0,
+                -0.7071
+            ]
+        ],
+        "arm4_right_link": [
+            "RightLowerArm",
+            0,
+            10,
+            [
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0,
+                0,
+                0,
+                1
+            ]
+        ],
+        "wrist1_right_link": [
+            "RightHand",
+            0,
+            10,
+            [
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0,
+                0,
+                0,
+                1
+            ]
+        ]
+    },
+    "ik_match_table2": {}
+}

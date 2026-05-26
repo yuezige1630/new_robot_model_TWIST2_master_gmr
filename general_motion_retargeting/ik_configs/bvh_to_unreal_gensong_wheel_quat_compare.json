@@ -1,0 +1,246 @@
+{
+    "robot_root_name": "base_link",
+    "human_root_name": "Hips",
+    "ground_height": 0.0,
+    "human_height_assumption": 1.8,
+    "use_ik_match_table1": true,
+    "use_ik_match_table2": false,
+    "human_scale_table": {
+        "Hips": 1.1,
+        "Spine": 1.1,
+        "Spine3": 1.1,
+        "LeftUpperLeg": 1.0,
+        "LeftLowerLeg": 1.0,
+        "LeftToe": 1.1,
+        "LeftShoulder": 1.1,
+        "RightShoulder": 1.1,
+        "LeftUpperArm": 0.75,
+        "RightUpperArm": 0.75,
+        "LeftLowerArm": 0.75,
+        "RightLowerArm": 0.75,
+        "LeftHand": 0.75,
+        "RightHand": 0.75,
+        "RightThumbFinger": 1.0,
+        "RightThumbFinger1": 1.0,
+        "RightThumbFinger2": 1.0,
+        "RightIndexFinger": 1.0,
+        "RightIndexFinger1": 1.0,
+        "RightIndexFinger2": 1.0,
+        "RightIndexFinger3": 1.0,
+        "RightMiddleFinger": 1.0,
+        "RightMiddleFinger1": 1.0,
+        "RightMiddleFinger2": 1.0,
+        "RightMiddleFinger3": 1.0,
+        "RightRingFinger": 1.0,
+        "RightRingFinger1": 1.0,
+        "RightRingFinger2": 1.0,
+        "RightRingFinger3": 1.0,
+        "RightPinkyFinger": 1.0,
+        "RightPinkyFinger1": 1.0,
+        "RightPinkyFinger2": 1.0,
+        "RightPinkyFinger3": 1.0,
+        "LeftThumbFinger": 1.0,
+        "LeftThumbFinger1": 1.0,
+        "LeftThumbFinger2": 1.0,
+        "LeftIndexFinger": 1.0,
+        "LeftIndexFinger1": 1.0,
+        "LeftIndexFinger2": 1.0,
+        "LeftIndexFinger3": 1.0,
+        "LeftMiddleFinger": 1.0,
+        "LeftMiddleFinger1": 1.0,
+        "LeftMiddleFinger2": 1.0,
+        "LeftMiddleFinger3": 1.0,
+        "LeftRingFinger": 1.0,
+        "LeftRingFinger1": 1.0,
+        "LeftRingFinger2": 1.0,
+        "LeftRingFinger3": 1.0,
+        "LeftPinkyFinger": 1.0,
+        "LeftPinkyFinger1": 1.0,
+        "LeftPinkyFinger2": 1.0,
+        "LeftPinkyFinger3": 1.0
+    },
+    "ik_match_table1": {
+        "base_link": [
+            "LeftToe",
+            100,
+            10,
+            [
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.5,
+                -0.5,
+                -0.5,
+                -0.5
+            ]
+        ],
+        "chest_link": [
+            "Spine3",
+            0,
+            200,
+            [
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.477714,
+                -0.521334,
+                -0.521334,
+                -0.477714
+            ]
+        ],
+        "waist_up_link": [
+            "Hips",
+            0,
+            200,
+            [
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.477714,
+                -0.521334,
+                -0.521334,
+                -0.477714
+            ]
+        ],
+        "waist_low_link": [
+            "Spine",
+            0,
+            200,
+            [
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.477714,
+                -0.521334,
+                -0.521334,
+                -0.477714
+            ]
+        ],
+        "leg_up_link": [
+            "LeftLowerLeg",
+            10,
+            10,
+            [
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                -0.70710678,
+                -0.70710678,
+                0.0
+            ]
+        ],
+        "arm2_left_link": [
+            "LeftUpperArm",
+            0,
+            30,
+            [
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.657297,
+                -0.139622,
+                -0.736983,
+                -0.072956
+            ]
+        ],
+        "arm4_left_link": [
+            "LeftLowerArm",
+            0,
+            10,
+            [
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.985411,
+                -0.143364,
+                0.008748,
+                -0.091293
+            ]
+        ],
+        "wrist3_left_link": [
+            "LeftHand",
+            0,
+            10,
+            [
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.93566,
+                -0.038433,
+                -0.321923,
+                -0.139385
+            ]
+        ],
+        "arm2_right_link": [
+            "RightUpperArm",
+            0,
+            30,
+            [
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.121343,
+                -0.752903,
+                -0.128263,
+                -0.634004
+            ]
+        ],
+        "arm4_right_link": [
+            "RightLowerArm",
+            0,
+            10,
+            [
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.125325,
+                0.033814,
+                -0.092614,
+                -0.987205
+            ]
+        ],
+        "wrist3_right_link": [
+            "RightHand",
+            0,
+            10,
+            [
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.149332,
+                -0.391162,
+                0.14478,
+                -0.89651
+            ]
+        ]
+    },
+    "ik_match_table2": {},
+    "_note_quat_compare": {
+        "method": "Unreal BVH axes remapped as BVH X/Y/Z -> robot Y/Z/X; torso rotation is held with high weights because this BVH keeps hips/spine nearly static; arm chain uses arm2/arm4/wrist3 with lower upper-arm weight; upper limb scale set to 0.75",
+        "source_bvh": "deploy_gensong/datasets/pick up.bvh",
+        "created_for": "bvh_unreal -> gensong_wheel arm coordinate debug"
+    }
+}

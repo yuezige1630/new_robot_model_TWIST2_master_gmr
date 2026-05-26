@@ -1,0 +1,525 @@
+{
+  "robot_root_name": "base_link",
+  "human_root_name": "Hips",
+  "ground_height": 0.0,
+  "human_height_assumption": 1.8,
+  "use_ik_match_table1": true,
+  "use_ik_match_table2": false,
+  "human_scale_table": {
+    "Hips": 1.1,
+    "Spine": 1.1,
+    "Spine3": 1.1,
+    "LeftUpperLeg": 1.1,
+    "LeftLowerLeg": 1.1,
+    "LeftToe": 1.1,
+    "LeftShoulder": 1.1,
+    "RightShoulder": 1.1,
+    "LeftUpperArm": 0.75,
+    "RightUpperArm": 0.75,
+    "LeftLowerArm": 0.75,
+    "RightLowerArm": 0.75,
+    "LeftHand": 0.75,
+    "RightHand": 0.75,
+    "RightThumbFinger": 1.0,
+    "RightThumbFinger1": 1.0,
+    "RightThumbFinger2": 1.0,
+    "RightIndexFinger": 1.0,
+    "RightIndexFinger1": 1.0,
+    "RightIndexFinger2": 1.0,
+    "RightIndexFinger3": 1.0,
+    "RightMiddleFinger": 1.0,
+    "RightMiddleFinger1": 1.0,
+    "RightMiddleFinger2": 1.0,
+    "RightMiddleFinger3": 1.0,
+    "RightRingFinger": 1.0,
+    "RightRingFinger1": 1.0,
+    "RightRingFinger2": 1.0,
+    "RightRingFinger3": 1.0,
+    "RightPinkyFinger": 1.0,
+    "RightPinkyFinger1": 1.0,
+    "RightPinkyFinger2": 1.0,
+    "RightPinkyFinger3": 1.0,
+    "LeftThumbFinger": 1.0,
+    "LeftThumbFinger1": 1.0,
+    "LeftThumbFinger2": 1.0,
+    "LeftIndexFinger": 1.0,
+    "LeftIndexFinger1": 1.0,
+    "LeftIndexFinger2": 1.0,
+    "LeftIndexFinger3": 1.0,
+    "LeftMiddleFinger": 1.0,
+    "LeftMiddleFinger1": 1.0,
+    "LeftMiddleFinger2": 1.0,
+    "LeftMiddleFinger3": 1.0,
+    "LeftRingFinger": 1.0,
+    "LeftRingFinger1": 1.0,
+    "LeftRingFinger2": 1.0,
+    "LeftRingFinger3": 1.0,
+    "LeftPinkyFinger": 1.0,
+    "LeftPinkyFinger1": 1.0,
+    "LeftPinkyFinger2": 1.0,
+    "LeftPinkyFinger3": 1.0
+  },
+  "ik_match_table1": {
+    "base_link": [
+      "LeftToe",
+      100,
+      10,
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.70710678,
+        0.0,
+        0.0,
+        0.70710678
+      ]
+    ],
+    "waist_low_link": [
+      "Hips",
+      20,
+      10,
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.70710678,
+        0.0,
+        0.0,
+        0.70710678
+      ]
+    ],
+    "waist_up_link": [
+      "Spine",
+      0,
+      10,
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.70710678,
+        0.0,
+        0.0,
+        0.70710678
+      ]
+    ],
+    "leg_up_link": [
+      "LeftUpperLeg",
+      0,
+      10,
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.5,
+        0.5,
+        -0.5,
+        0.5
+      ]
+    ],
+    "leg_low_link": [
+      "LeftLowerLeg",
+      10,
+      10,
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.5,
+        -0.5,
+        0.5,
+        0.5
+      ]
+    ],
+    "chest_link": [
+      "Spine3",
+      10,
+      10,
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.70710678,
+        0.0,
+        0.0,
+        0.70710678
+      ]
+    ],
+    "arm3_left_link": [
+      "LeftUpperArm",
+      0,
+      30,
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    ],
+    "arm4_left_link": [
+      "LeftLowerArm",
+      0,
+      10,
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.70710678,
+        0.70710678
+      ]
+    ],
+    "wrist3_left_link": [
+      "LeftHand",
+      0,
+      10,
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.70710678,
+        0.70710678
+      ]
+    ],
+    "arm3_right_link": [
+      "RightUpperArm",
+      0,
+      30,
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.5,
+        -0.5,
+        -0.5,
+        0.5
+      ]
+    ],
+    "arm4_right_link": [
+      "RightLowerArm",
+      0,
+      10,
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.70710678,
+        -0.70710678,
+        0.0,
+        0.0
+      ]
+    ],
+    "wrist3_right_link": [
+      "RightHand",
+      0,
+      10,
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.70710678,
+        -0.70710678,
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  "ik_match_table2": {},
+  "viz_compare": {
+    "align_world_y_to_x": true,
+    "human_points": [
+      "Hips",
+      "Spine",
+      "Spine3",
+      "LeftHand",
+      "RightHand",
+      "LeftToe"
+    ],
+    "robot_bodies": [
+      "base_link",
+      "waist_low_link",
+      "waist_up_link",
+      "leg_up_link",
+      "leg_low_link",
+      "chest_link",
+      "arm2_left_link",
+      "arm4_left_link",
+      "wrist3_left_link",
+      "arm2_right_link",
+      "arm4_right_link",
+      "wrist3_right_link"
+    ],
+    "lines_human": [
+      [
+        "Hips",
+        "Spine",
+        "Spine3"
+      ]
+    ],
+    "lines_robot": [
+      [
+        "base_link",
+        "waist_low_link",
+        "waist_up_link",
+        "chest_link"
+      ]
+    ]
+  },
+  "quat_rotation_notes": {
+    "description": "以下注释统一采用内旋(局部轴)与右乘约定，从单位四元数(1,0,0,0)分步得到目标四元数。",
+    "axis_convention": "Rx/Ry/Rz 表示绕当前(随体)坐标轴按右手系旋转；四元数顺序为 [w,x,y,z]；steps 按书写顺序从左到右依次右乘。",
+    "entries": {
+      "base_link": {
+        "target_quat_wxyz": [
+          0.70710678,
+          0.0,
+          0.0,
+          0.70710678
+        ],
+        "from_identity": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "convention": "q_total = q_identity ⊗ q_step_1 ⊗ q_step_2 ⊗ ... ⊗ q_step_n",
+        "steps": [
+          "Rz(+90°)"
+        ]
+      },
+      "waist_low_link": {
+        "target_quat_wxyz": [
+          0.70710678,
+          0.0,
+          0.0,
+          0.70710678
+        ],
+        "from_identity": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "convention": "q_total = q_identity ⊗ q_step_1 ⊗ q_step_2 ⊗ ... ⊗ q_step_n",
+        "steps": [
+          "Rz(+90°)"
+        ]
+      },
+      "waist_up_link": {
+        "target_quat_wxyz": [
+          0.70710678,
+          0.0,
+          0.0,
+          0.70710678
+        ],
+        "from_identity": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "convention": "q_total = q_identity ⊗ q_step_1 ⊗ q_step_2 ⊗ ... ⊗ q_step_n",
+        "steps": [
+          "Rz(+90°)"
+        ]
+      },
+      "leg_up_link": {
+        "target_quat_wxyz": [
+          0.5,
+          0.5,
+          -0.5,
+          0.5
+        ],
+        "from_identity": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "convention": "q_total = q_identity ⊗ q_step_1 ⊗ q_step_2 ⊗ ... ⊗ q_step_n",
+        "steps": [
+          "Ry(-90°)",
+          "Rx(+90°)"
+        ]
+      },
+      "leg_low_link": {
+        "target_quat_wxyz": [
+          0.5,
+          -0.5,
+          0.5,
+          0.5
+        ],
+        "from_identity": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "convention": "q_total = q_identity ⊗ q_step_1 ⊗ q_step_2 ⊗ ... ⊗ q_step_n",
+        "steps": [
+          "Ry(+90°)",
+          "Rx(-90°)"
+        ]
+      },
+      "chest_link": {
+        "target_quat_wxyz": [
+          0.70710678,
+          0.0,
+          0.0,
+          0.70710678
+        ],
+        "from_identity": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "convention": "q_total = q_identity ⊗ q_step_1 ⊗ q_step_2 ⊗ ... ⊗ q_step_n",
+        "steps": [
+          "Rz(+90°)"
+        ]
+      },
+      "arm2_left_link": {
+        "target_quat_wxyz": [
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "from_identity": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "convention": "q_total = q_identity ⊗ q_step_1 ⊗ q_step_2 ⊗ ... ⊗ q_step_n",
+        "steps": [
+          "Rz(+90°)",
+          "Rx(+90°)"
+        ]
+      },
+      "arm4_left_link": {
+        "target_quat_wxyz": [
+          0.0,
+          0.0,
+          0.70710678,
+          0.70710678
+        ],
+        "from_identity": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "convention": "q_total = q_identity ⊗ q_step_1 ⊗ q_step_2 ⊗ ... ⊗ q_step_n",
+        "steps": [
+          "Rz(180°)",
+          "Rx(+90°)"
+        ]
+      },
+      "wrist3_left_link": {
+        "target_quat_wxyz": [
+          0.0,
+          0.0,
+          0.70710678,
+          0.70710678
+        ],
+        "from_identity": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "convention": "q_total = q_identity ⊗ q_step_1 ⊗ q_step_2 ⊗ ... ⊗ q_step_n",
+        "steps": [
+          "Rz(180°)",
+          "Rx(+90°)"
+        ]
+      },
+      "arm2_right_link": {
+        "target_quat_wxyz": [
+          0.5,
+          -0.5,
+          -0.5,
+          0.5
+        ],
+        "from_identity": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "convention": "q_total = q_identity ⊗ q_step_1 ⊗ q_step_2 ⊗ ... ⊗ q_step_n",
+        "steps": [
+          "Rz(+90°)",
+          "Rx(-90°)"
+        ]
+      },
+      "arm4_right_link": {
+        "target_quat_wxyz": [
+          0.70710678,
+          -0.70710678,
+          0.0,
+          0.0
+        ],
+        "from_identity": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "convention": "q_total = q_identity ⊗ q_step_1 ⊗ q_step_2 ⊗ ... ⊗ q_step_n",
+        "steps": [
+          "Rx(-90°)"
+        ]
+      },
+      "wrist3_right_link": {
+        "target_quat_wxyz": [
+          0.70710678,
+          -0.70710678,
+          0.0,
+          0.0
+        ],
+        "from_identity": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "convention": "q_total = q_identity ⊗ q_step_1 ⊗ q_step_2 ⊗ ... ⊗ q_step_n",
+        "steps": [
+          "Rx(-90°)"
+        ]
+      }
+    }
+  }
+}

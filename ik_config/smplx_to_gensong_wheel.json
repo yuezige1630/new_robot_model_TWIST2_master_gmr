@@ -1,0 +1,200 @@
+{
+    "robot_root_name": "base_link",
+    "human_root_name": "pelvis",
+    "ground_height": 0.0,
+    "human_height_assumption": 1.8,
+    "use_ik_match_table1": true,
+    "use_ik_match_table2": false,
+    "human_scale_table": {
+        "pelvis": 1.1,
+        
+        "spine3": 1.1,
+        "left_hip": 1.1,
+        "left_knee": 1.1,
+        "left_foot": 1.1,
+
+        "left_shoulder": 1.1,
+        "right_shoulder": 1.1,
+        "left_elbow": 1.1,
+        "right_elbow": 1.1,
+        "left_wrist": 1.1,
+        "right_wrist": 1.1
+    },
+
+    "ik_match_table1": {
+        "base_link": [
+            "left_foot",
+            100,
+            10,
+            [
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.5,
+                -0.5,
+                -0.5,
+                -0.5
+            ]
+        ],
+        "chest_link": [
+            "spine3",
+            0,
+            10,
+            [
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.5,
+                -0.5,
+                -0.5,
+                -0.5
+            ]
+        ],
+        "waist_up_link": [
+            "pelvis",
+            0,
+            10,
+            [
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.5,
+                -0.5,
+                -0.5,
+                -0.5
+            ]
+        ],
+        "waist_low_link": [
+            "left_hip",
+            10,
+            10,
+            [
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.5,
+                -0.5,
+                -0.5,
+                -0.5
+            ]
+        ],
+        "leg_up_link": [
+            "left_knee",
+            0,
+            10,
+            [
+                0.0,
+                0.0,
+                0.0
+            ],
+            [0.0, -0.70710678, -0.70710678, 0.0]
+           
+        ],
+
+        "arm3_left_link": [
+            "left_shoulder",
+            0,
+            10,
+            [
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.70710678,
+                0.0,
+                -0.70710678,
+                0.0
+            ]
+        ],
+        "arm4_left_link": [
+            "left_elbow",
+            0,
+            10,
+            [
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ]
+        ],
+        "wrist1_left_link": [
+            "left_wrist",
+            0,
+            10,
+            [
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ]
+        ],
+        "arm3_right_link": [
+            "right_shoulder",
+            0,
+            10,
+            [
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.70710678,
+                0.0,
+                0.70710678
+            ]
+        ],
+        "arm4_right_link": [
+            "right_elbow",
+            0,
+            10,
+            [
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                -1.0
+            ]
+        ],
+        "wrist1_right_link": [
+            "right_wrist",
+            0,
+            10,
+            [
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                -1.0
+            ]
+        ]
+    },
+    "ik_match_table2": {}
+}
